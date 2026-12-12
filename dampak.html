@@ -606,7 +606,7 @@
         color: #fff;
         position: relative;
         overflow: hidden;
-        background: var(--midnight-pines) url("/hero2.jpeg") center/cover;
+        background: var(--midnight-pines) url("hero2.jpeg") center/cover;
       }
       .hero::before {
         content: "";
@@ -1030,20 +1030,6 @@
       .src {
         font-size: 0.72rem;
         opacity: 0.65;
-      }
-      .seg {
-        display: grid;
-        grid-template-columns: repeat(20, 1fr);
-        gap: 3px;
-        height: 14px;
-      }
-      .seg span {
-        border-radius: 3px;
-        background: rgba(255, 255, 255, 0.14);
-        transition: background 0.3s;
-      }
-      .in .seg span.on {
-        background: #71e052;
       }
       .legend {
         display: flex;
@@ -1854,7 +1840,7 @@
   </head>
   <body>
     <div class="progress"><div id="bar"></div></div>
-    <button class="totop" id="top" aria-label="Kembali ke atas">
+    <button class="back-to-top" id="top" aria-label="Kembali ke atas">
       <i class="fa-solid fa-arrow-up"></i>
     </button>
 
@@ -1909,7 +1895,7 @@
               </div></a
             >
             <a href="program.html#dampakSection" class="dropdown-item"
-              ><div class="ic"><i class="fa-solid fa-chart-line"></i></div>
+              ><div class="icon"><i class="fa-solid fa-chart-line"></i></div>
               <div>
                 <b>Dampak Lingkungan</b
                 ><small>Metrik kenaikan keanekaragaman hayati</small>
@@ -1977,12 +1963,10 @@
       <div class="hero-main">
         <div class="side side-left" aria-label="Satwa Kalimantan">
           <a class="card" href="#satwa"
-            ><img src="/kalimantannature_jpg.jpeg" /></a
-          ><a class="card" href="#satwa"
-            ><img src="/kalimantananimals.jpeg" /></a
-          ><a class="card" href="#satwa"
-            ><img src="/kalimantanculture.jpeg" /></a
-          ><a class="card" href="#satwa"><img src="/bekantan.jpeg" /></a>
+            ><img src="kalimantannature_jpg.jpeg" /></a
+          ><a class="card" href="#satwa"><img src="kalimantananimals.jpeg" /></a
+          ><a class="card" href="#satwa"><img src="kalimantanculture.jpeg" /></a
+          ><a class="card" href="#satwa"><img src="bekantan.jpeg" /></a>
         </div>
         <div class="hero-text reveal">
           <h1>Selamatkan <span class="accent">Paru-Paru Dunia.</span></h1>
@@ -1994,13 +1978,12 @@
           ></a>
         </div>
         <div class="side side-right" aria-label="Satwa Kalimantan">
-          <a class="card" href="#satwa"
-            ><img src="/kalimantanmountain.jpeg" /></a
+          <a class="card" href="#satwa"><img src="kalimantanmountain.jpeg" /></a
           ><a class="card" href="#satwa"
-            ><img src="/kalimantananimals2.jpeg" /></a
-          ><a class="card" href="#satwa"><img src="/culture.jpeg" /></a
+            ><img src="kalimantananimals2.jpeg" /></a
+          ><a class="card" href="#satwa"><img src="culture.jpeg" /></a
           ><a class="card" href="#satwa"
-            ><img src="/kalimantanculture2.jpeg"
+            ><img src="kalimantanculture2.jpeg"
           /></a>
         </div>
       </div>
@@ -2024,7 +2007,7 @@
         <div class="bento">
           <div class="bento-card big reveal">
             <img
-              src="/hutan.png"
+              src="hutan.png"
               style="border-radius: 16px; width: 100%; display: block"
             />
             <small><i class="fa-solid fa-tree"></i> Hutan terdampak</small>
@@ -2042,7 +2025,7 @@
                 <path
                   d="M0,54 L28,51 L45,53 L75,44 L105,45 L138,33 L165,35 L205,21 L235,23 L272,11 L300,6"
                   fill="none"
-                  stroke="#10b981"
+                  stroke="71e052"
                   stroke-width="2.5"
                   stroke-linecap="round"
                   stroke-linejoin="round"
@@ -2196,12 +2179,12 @@
           <h3>Pendidikan</h3>
           <p>Sekolah libur, kegiatan KBM terhambat.</p>
         </div>
-        <div class="ccard reveal d2">
+        <div class="ccard reveal delay-2">
           <i class="fa-solid fa-sack-dollar"></i>
           <h3>Ekonomi</h3>
           <p>Mata pencaharian dan UMKM terkena dampaknya.</p>
         </div>
-        <div class="ccard reveal d3">
+        <div class="ccard reveal delay-3">
           <i class="fa-solid fa-paw"></i>
           <h3>Satwa</h3>
           <p>Habitat yang hilang dan satwa terjebak api.</p>
@@ -2216,16 +2199,16 @@
           <div class="swiper swiperA">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
-                <img src="/deforestation.jpg" alt="Pemanasan Global 1" />
+                <img src="deforestation.jpg" />
               </div>
               <div class="swiper-slide">
-                <img src="/pabrik.jpg" alt="Pemanasan Global 2" />
+                <img src="pabrik.jpg" />
               </div>
               <div class="swiper-slide">
-                <img src="/deforestasi.jpg" alt="Pemanasan Global 3" />
+                <img src="deforestasi.jpg" />
               </div>
               <div class="swiper-slide">
-                <img src="/fire.jfif.jpg" alt="Pemanasan Global 4" />
+                <img src="fire.jfif.jpg" />
               </div>
             </div>
             <button class="nav-button nav-prev" aria-label="Sebelumnya">
@@ -2345,16 +2328,16 @@
           <div class="swiper swiperB">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
-                <img src="/kukang.jpeg" />
+                <img src="kukang.jpeg" />
               </div>
               <div class="swiper-slide">
-                <img src="/orangutan2.jpg" />
+                <img src="orangutan2.jpg" />
               </div>
               <div class="swiper-slide">
-                <img src="/beruang.jpg" />
+                <img src="beruang.jpg" />
               </div>
               <div class="swiper-slide">
-                <img src="/gajah.jfif" />
+                <img src="gajah.jfif" />
               </div>
             </div>
             <div class="swiper-pagination glass-pag"></div>
@@ -2371,16 +2354,16 @@
             <div class="swiper swiperC">
               <div class="swiper-wrapper">
                 <div class="swiper-slide">
-                  <img src="/asap.jpg" />
+                  <img src="asap.jpg" />
                 </div>
                 <div class="swiper-slide">
-                  <img src="/dampak.jpg" />
+                  <img src="dampak.jpg" />
                 </div>
                 <div class="swiper-slide">
-                  <img src="/manusia2.jpeg" />
+                  <img src="manusia2.jpeg" />
                 </div>
                 <div class="swiper-slide">
-                  <img src="/pedagang2.jpg" />
+                  <img src="pedagang2.jpg" />
                 </div>
               </div>
               <button class="nav-button nav-prev" aria-label="Sebelumnya">
@@ -2789,16 +2772,23 @@
 
         var nav = $("navbar"),
           bar = $("bar"),
-          top = $("top");
+          top = $("top"),
+          ticking = false;
         function onScroll() {
-          var y = scrollY,
-            max = html.scrollHeight - innerHeight;
-          bar.style.width = (max > 0 ? (y / max) * 100 : 0) + "%";
-          nav.classList.toggle("scrolled", y > 40);
-          top.classList.toggle("on", y > 350);
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(function () {
+            var y = scrollY,
+              max = html.scrollHeight - innerHeight;
+            bar.style.transform = "scaleX(" + (max > 0 ? y / max : 0) + ")";
+            nav.classList.toggle("scrolled", y > 40);
+            top.classList.toggle("on", y > 350);
+            ticking = false;
+          });
         }
         addEventListener("scroll", onScroll, { passive: true });
         onScroll();
+
         top.addEventListener("click", function () {
           scrollTo({ top: 0, behavior: "smooth" });
         });
@@ -2821,16 +2811,6 @@
           .forEach(function (el) {
             io.observe(el);
           });
-
-        var seg = $("seg");
-        if (seg) {
-          for (var j = 0; j < 20; j++) {
-            var b = document.createElement("span");
-            if (j < 15) b.className = "on";
-            b.style.transitionDelay = j * 60 + "ms";
-            seg.appendChild(b);
-          }
-        }
 
         function count(el) {
           var t = parseFloat(el.dataset.target),
@@ -2948,25 +2928,6 @@
         addEventListener("load", fixAcc);
         addEventListener("resize", fixAcc);
 
-        var hf = $("heroFrame");
-        if (hf && matchMedia("(hover:hover)").matches) {
-          var w = hf.parentNode;
-          w.addEventListener("mousemove", function (e) {
-            var r = hf.getBoundingClientRect(),
-              x = (e.clientX - r.left) / r.width - 0.5,
-              y = (e.clientY - r.top) / r.height - 0.5;
-            hf.style.transform =
-              "perspective(900px) rotateY(" +
-              x * 8 +
-              "deg) rotateX(" +
-              -y * 8 +
-              "deg)";
-          });
-          w.addEventListener("mouseleave", function () {
-            hf.style.transform = "";
-          });
-        }
-
         function popup(btn, modal) {
           var m = $(modal);
           function set(o) {
@@ -3005,20 +2966,6 @@
         });
         setTimeout(hide, 4000);
       })();
-
-      var ticking = false;
-      function onScroll() {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          var y = scrollY,
-            max = html.scrollHeight - innerHeight;
-          bar.style.transform = "scaleX(" + (max > 0 ? y / max : 0) + ")";
-          nav.classList.toggle("scrolled", y > 40);
-          top.classList.toggle("on", y > 350);
-          ticking = false;
-        });
-      }
     </script>
 
     <script>
